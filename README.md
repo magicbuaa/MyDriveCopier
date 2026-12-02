@@ -2,8 +2,8 @@
 > **One-Click Recursive Google Drive™ Folder Duplicator for Chrome**
 
 [![Website](https://img.shields.io/badge/Website-mydrivecopier.com-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mydrivecopier.com)
-[![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-v1.0.6_Available-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/mydrive-copier-recursive/iblkpbllaopfleijcbgdhepjlfhblden)
-[![Version](https://img.shields.io/badge/version-v1.0.6-blue.svg?style=for-the-badge)](https://github.com/magicbuaa/MyDriveCopier/releases/tag/v1.0.6)
+[![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-v1.1.1_Available-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/mydrive-copier-recursive/iblkpbllaopfleijcbgdhepjlfhblden)
+[![Version](https://img.shields.io/badge/version-v1.1.1-blue.svg?style=for-the-badge)](https://github.com/magicbuaa/MyDriveCopier/releases/tag/v1.1.1)
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-success?style=for-the-badge)](https://developer.chrome.com/docs/extensions/develop/migrate/what-is-mv3)
 [![License: Proprietary](https://img.shields.io/badge/License-Proprietary-red.svg?style=for-the-badge)](LICENSE)
 
@@ -135,6 +135,7 @@ If you wish to use your own Google Cloud OAuth credentials:
 | Plan | Price | Features Included |
 | :--- | :---: | :--- |
 | **Free Trial** | **$0.00** | • Copy up to **50 files** 100% free on install<br>• Full multi-threaded copying & MD5 deduplication<br>• Real-time Task Manager dashboard<br>• No credit card required |
+| **24-Hour Pass** | **$3.99** *(one-time)* | • **Unlimited** recursive folder and file transfers for **24 hours**<br>• Timer starts only upon activation (not purchase)<br>• Ideal for one-off migrations & large backups<br>• No subscription or auto-renewal |
 | **Lifetime License** | **$12.99** *(one-time)* | • **Unlimited** recursive folder and file transfers forever<br>• Activate on up to **3 personal devices**<br>• Free lifetime updates and new features<br>• Priority customer support (`support@mydrivecopier.com`) |
 
 ---
